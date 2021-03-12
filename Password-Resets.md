@@ -3,8 +3,6 @@ There are currently two options for resetting user passwords:
 1. Changing passwords manually 
 2. Letting users reset their own passwords
 
-You can read more about 
-
 ## Changing passwords manually
 
 In order to change user passwords, a script is included inside the docker container. You can run it as follows:
