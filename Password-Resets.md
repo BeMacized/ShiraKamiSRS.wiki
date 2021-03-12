@@ -26,7 +26,7 @@ $ docker exec -it shirakamisrs ./scripts/set-password.sh mail@example.com hunter
 When setting up this method for password resets, users will be able to reset their passwords via the "forgot password" flow on the sign-in screen. When they attempt to reset their password, they will be sent an email with a temporary link, which they can use to change their password.
 
 In order to let users reset their own passwords, a SMTP server has to be configured for ShiraKamiSRS to be able to send emails.
-To read on how to configure this, please read the page on [Configuring SMTP]().
+To read on how to configure this, please read the page on [[Configuring SMTP]].
 
 When a SMTP server has been correctly configured, password resets can be enabled for users by setting the `ENABLE_PASSWORD_RESETS` variable to `true`.
 
