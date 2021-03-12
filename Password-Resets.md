@@ -26,5 +26,5 @@ When setting up this method for password resets, users will be able to reset the
 In order to let users reset their own passwords, a SMTP server has to be configured for ShiraKamiSRS to be able to send emails.
 To find out how to configure this, please read the page on [[Configuring SMTP]].
 
-When a SMTP server has been correctly configured, password resets can be enabled for users by setting the `ENABLE_PASSWORD_RESETS` variable to `true`.
+When a SMTP server has been correctly configured, password resets can be enabled for users by setting the `ENABLE_PASSWORD_RESETS` environment variable to `true`.
 
