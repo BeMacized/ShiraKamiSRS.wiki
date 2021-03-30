@@ -1,5 +1,16 @@
 ShiraKamiSRS uses a repository system for users to discover new card sets to add. By default, every ShiraKamiSRS instance is loaded with a reference to the main public repository. Additionally, users can add third-party repositories to ShiraKamiSRS to gain access to more sets hosted within these repositories. 
 
+**Table of Contents:**
+- [Hosting a repository](#hosting-a-repository)
+  * [Hosting on GitHub: Repository Template](#hosting-on-github--repository-template)
+    + [Initial Setup](#initial-setup)
+    + [Updating the repository](#updating-the-repository)
+  * [Manually hosting a repository](#manually-hosting-a-repository)
+    + [Writing the repository index file](#writing-the-repository-index-file)
+- [Repository Index Specification (v1)](#repository-index-specification--v1-)
+  * [Model](#model)
+    + [TypeScript Definitions](#typescript-definitions)
+
 ## Hosting a repository
 
 Anyone can host a custom set repository to share around. A repository in its most basic form is just a webserver that hosts some set export json files, with an index file for ShiraKamiSRS to read. 
