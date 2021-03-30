@@ -50,3 +50,70 @@ You're done! It can take a few minutes before ShiraKamiSRS instances stop cachin
 
 ### Manually hosting a repository
 
+You do not have to host your set repository on GitHub, or even use the template if you do not want to.
+If you have your own webserver, you can simply host the files yourself. 
+The publicly accessible url to access the index file is your repository URL.
+
+Even when hosting the repository yourself, the simplest option is still to use the repository template: 
+Simply follow the instructions in the section above, and host the files within the `repository` folder on your own webserver.
+
+#### Writing the repository index file
+In case you want to manually write the repository index file rather than use the repository template to generate it, the format is described below.
+
+## Repository Index Specification (v1)
+
+### Model
+
+**RepositoryIndex**
+
+| **Key**       | **Value type** | **Required** | **Description**                                                                                                                                             |
+|---------------|----------------|--------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `version`     | "v1"           | Yes          | Describes the version of the repository index specification used.                                                                                           |
+| `publicId`    | String         | Yes          | A unique identifier for your repository. Usually a UUID. It is recommended to randomly generate this property to avoid any overlap with other repositories. |
+| `name`        | String         | Yes          | The name for your repository, as shown in ShiraKamiSRS.                                                                                                     |
+| `imageUrl`    | String         | No           | The url for the image to be shown as the icon for your repository.                                                                                          |
+| `homePageUrl` | String         | No           | The home page url for your set.                                                                                                                             |
+| `sets`        | RepositoryIndexSet[] | Yes          | An array of set references                                                                                                                                  |
+
+**RepositoryIndexSet**
+
+| **Key**         | **Value type** | **Required** | **Description**                                                                                  |
+|-----------------|----------------|--------------|--------------------------------------------------------------------------------------------------|
+| `name`          | String         | Yes          | The name of the set. Should match the name specified in the set export.                          |
+| `exportVersion` | String         | Yes          | The version of the set export. Should match the version specified in the set export.             |
+| `description`   | String         | No           | A description for the set to be shown in the repository listing in ShiraKamiSRS.                 |
+| `modes`         | ReviewMode[]    | Yes          | An array of the supported/default set modes. Should match the modes specified in the set export. |
+| `cardCount`     | String         | Yes          | The amount of cards in the set. Should match the amount of cards specified in the set export.    |
+| `file`          | String         | Yes          | A relative path to the set export file.                                                          |
+
+**ReviewMode**
+
+`ReviewMode` is a string enum, and should be one of the following values:
+- `enToJp`
+- `jpToEn` 
+- `kanjiToKana`
+
+
+#### TypeScript Definitions
+
+```
+export interface RepositoryIndex {
+    version: 'v1';
+    publicId: string;
+    name: string;
+    imageUrl?: string;
+    homePageUrl?: string;
+    sets: RepositoryIndexSet[];
+}
+
+export interface RepositoryIndexSet {
+    name: string;
+    exportVersion: string;
+    description?: string;
+    modes: ReviewMode[];
+    cardCount: number;
+    file: string;
+}
+
+export type ReviewMode = 'enToJp' | 'jpToEn' | 'kanjiToKana';
+```
