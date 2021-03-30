@@ -73,6 +73,8 @@ In case you want to manually write the repository index file rather than use the
 
 ## Repository Index Specification (v1)
 
+A good idea could be to look at an [example index file](https://github.com/BeMacized/ShiraKamiSRS-Public/blob/master/repository/index.json).
+
 ### Model
 
 **RepositoryIndex**
