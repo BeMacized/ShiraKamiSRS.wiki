@@ -107,7 +107,7 @@ In case you want to manually write the repository index file rather than use the
 
 #### TypeScript Definitions
 
-```
+```typescript
 export interface RepositoryIndex {
     version: 'v1';
     publicId: string;
