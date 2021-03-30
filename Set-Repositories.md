@@ -9,7 +9,7 @@ ShiraKamiSRS uses a repository system for users to discover new card sets to add
     + [Writing the repository index file](#writing-the-repository-index-file)
 - [Repository Index Specification (v1)](#repository-index-specification--v1-)
   * [Model](#model)
-    + [TypeScript Definitions](#typescript-definitions)
+  * [TypeScript Definitions](#typescript-definitions)
 
 ## Hosting a repository
 
@@ -105,7 +105,7 @@ In case you want to manually write the repository index file rather than use the
 - `kanjiToKana`
 
 
-#### TypeScript Definitions
+### TypeScript Definitions
 
 ```typescript
 export interface RepositoryIndex {
