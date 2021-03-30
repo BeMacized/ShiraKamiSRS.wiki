@@ -94,7 +94,7 @@ In case you want to manually write the repository index file rather than use the
 | `exportVersion` | String         | Yes          | The version of the set export. Should match the version specified in the set export.             |
 | `description`   | String         | No           | A description for the set to be shown in the repository listing in ShiraKamiSRS.                 |
 | `modes`         | ReviewMode[]    | Yes          | An array of the supported/default set modes. Should match the modes specified in the set export. |
-| `cardCount`     | String         | Yes          | The amount of cards in the set. Should match the amount of cards specified in the set export.    |
+| `cardCount`     | Number         | Yes          | The amount of cards in the set. Should match the amount of cards specified in the set export.    |
 | `file`          | String         | Yes          | A relative path to the set export file.                                                          |
 
 **ReviewMode**
