@@ -3,7 +3,7 @@ ShiraKamiSRS uses a repository system for users to discover new card sets to add
 **Table of Contents:**
 - [Hosting a repository](#hosting-a-repository)
   * [Hosting on GitHub: Repository Template](#hosting-on-github--repository-template)
-    + [Initial Setup](#initial-setup)
+    + [Initial setup](#initial-setup)
     + [Updating the repository](#updating-the-repository)
   * [Manually hosting a repository](#manually-hosting-a-repository)
     + [Writing the repository index file](#writing-the-repository-index-file)
@@ -21,7 +21,7 @@ The easiest way to host your own repository, is by forking the [repository templ
 
 As a prerequisite, make sure you have a recent version of [NodeJS](https://nodejs.org/en/) (and npm) installed on your local machine.
 
-#### Initial Setup
+#### Initial setup
 
 1. Start by forking the [repository template](https://github.com/BeMacized/ShiraKamiSRS-Repository-Template).
 2. Clone it to your local machine with `git clone <git_url>`.
