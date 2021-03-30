@@ -15,6 +15,8 @@ ShiraKamiSRS uses a repository system for users to discover new card sets to add
 
 Anyone can host a custom set repository to share around. A repository in its most basic form is just a webserver that hosts some set export json files, with an index file for ShiraKamiSRS to read. 
 
+In the future it might be made possible to host public repositories from ShiraKamiSRS itself, removing the need for users to host the repository themselves, and lowering the barrier to entry.
+
 ### Hosting on GitHub: Repository Template
 
 The easiest way to host your own repository, is by forking the [repository template](https://github.com/BeMacized/ShiraKamiSRS-Repository-Template) and hosting the files from GitHub using GitHub Pages. 
