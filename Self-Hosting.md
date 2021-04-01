@@ -45,6 +45,8 @@ services:
     volumes:
       - ./mariadb/data:/var/lib/mysql
     environment:
+      - MYSQL_DATABASE=shirakami
+      - MYSQL_USER=shirakami
       - MYSQL_PASSWORD=<YOUR_DB_PASSWORD>
 ```
 
