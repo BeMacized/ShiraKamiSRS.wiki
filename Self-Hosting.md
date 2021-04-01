@@ -3,6 +3,13 @@ Here you will find instructions on how to host your own instance of ShiraKamiSRS
 ShiraKamiSRS is provided as a Docker image to run as a container. It requires access to a MariaDB instance. 
 The instructions below will guide you through setting up both.
 
+- [Prerequisites](#prerequisites)
+- [Setup](#setup)
+  * [Writing your compose file](#writing-your-compose-file)
+  * [Starting ShiraKamiSRS](#starting-shirakamisrs)
+- [Custom domain and HTTPS](#custom-domain-and-https)
+- [What's next?](#what-s-next-)
+
 ## Prerequisites
 
 The only requirement is that you have a machine with [Docker](https://docs.docker.com/get-docker/) and [Docker Compose](https://docs.docker.com/compose/install/) installed.
@@ -64,14 +71,16 @@ docker-compose up -d
 
 You can now visit your ShiraKamiSRS instance at `http://<your_machine_ip>:<web_port>`. 
 
-## Custom domain and SSL
+## Custom domain and HTTPS
 
 In case you are planning on running your ShiraKamiSRS instance publicly, it might be a good idea to:
-- Set up a custom domain
-- Enable SSL (HTTPS)
+- Set up a custom domain (for ease of use)
+- Enable HTTPS/SSL for security
 
-As ShiraKamiSRS does not support HTTPS out of the box, you are expected to use a reverse proxy for this functionality.
-Below will be described how to set this up using [Caddy](https://caddyserver.com/) as your reverse proxy, which will set up a SSL certificate for you via [Lets Encrypt](https://letsencrypt.org/).
+Setting up HTTPS is especially important for public instances, as it makes sure your users credentials are not sent in plaintext.
+
+As ShiraKamiSRS does not support HTTPS out of the box, you are expected to use a reverse proxy.
+Below will be described how to set this up using [Caddy](https://caddyserver.com/) as your reverse proxy, which will automatically set up a SSL certificate for you using [Lets Encrypt](https://letsencrypt.org/).
 
 We will assume you have already pointed your custom domain at your machine. You can do this by adding a DNS "A" record pointing towards your public IP. This guide will not go over how to do this. 
 
