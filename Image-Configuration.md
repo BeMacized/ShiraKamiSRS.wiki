@@ -2,6 +2,12 @@ On this page you will find all configuration options for when you are self-hosti
 
 They are provided through environment variables you set on the ShiraKamiSRS Docker container.
 
+- [General Configuration](#general-configuration)
+- [Security Configuration](#security-configuration)
+- [Database (MariaDB) Configuration](#database--mariadb--configuration)
+- [SMTP Configuration](#smtp-configuration)
+- [Development Configuration](#development-configuration)
+
 ## General Configuration
 | **Environment Variable** | **Description**                                                                                                                                                                                                                                                                                                                                                                           | **Value**        | **Example Value**            | **Default** |
 |--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|------------------------------|-------------|
