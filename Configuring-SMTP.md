@@ -6,15 +6,16 @@ The configuration for this can be done by setting the right environment variable
 
 The environment variables for this are as follows:
 
-| Environment Variable | Description                                | Value   | Example Value                | Default |
-|----------------------|--------------------------------------------|---------|------------------------------|---------|
-| SMTP_FROM_ADDRESS    | The address from which emails will be sent | String  | mail@example.com             |         |
-| SMTP_FROM_NAME       | The name of the sender                     | String  | My ShiraKamiSRS Instance     |         |
-| SMTP_HOST            | The hostname/address of the SMTP server    | String  | smtp.yourprovider.tld        |         |
-| SMTP_USER            | The username to use for authentication     | String  | mail@example.com             |         |
-| SMTP_PASSWORD        | The password to use for authentication     | String  | hunter2                      |         |
-| SMTP_PORT            | The port the SMTP server runs on           | Integer | 465                          | 587     |
-| SMTP_SECURE          | Whether to enable SSL/TLS                  | Boolean | true                         | false   |
+| **Environment Variable** | **Description**                                                                                                                                                                                                                                                                                                                                                                           | **Value**        | **Example Value**            | **Default** |
+|--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|------------------------------|-------------|
+| `SMTP_FROM_ADDRESS`    | The address from which emails will be sent | String  | mail@example.com             |         |
+| `SMTP_FROM_NAME`       | The name of the sender                     | String  | My ShiraKamiSRS Instance     |         |
+| `SMTP_HOST`            | The hostname/address of the SMTP server    | String  | smtp.yourprovider.tld        |         |
+| `SMTP_USER`            | The username to use for authentication     | String  | mail@example.com             |         |
+| `SMTP_PASSWORD`        | The password to use for authentication     | String  | hunter2                      |         |
+| `SMTP_PORT`            | The port the SMTP server runs on           | Integer |                              | 587     |
+| `SMTP_SECURE`          | Whether to enable SSL/TLS                  | Boolean | true                         | false   |
+| `SMTP_SUPPRESS`          | When set to `true`, ShiraKamiSRS will not send any emails, but still allow e-mail related functionality to be enabled. The relevant information which would otherwise be emailed is still logged to the console.                                                                                                                                                                          | Boolean          |                              | false       |
 
 ## Testing
 
