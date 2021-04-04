@@ -29,7 +29,7 @@ services:
 
   shirakamisrs:
     container_name: shirakamisrs
-    image: ghcr.io/bemacized/shirakami-srs:0
+    image: ghcr.io/bemacized/shirakami-srs:latest
     restart: unless-stopped
     ports:
       - <WEB_PORT>:3000
