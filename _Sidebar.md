@@ -3,3 +3,4 @@
     * [[Configuring SMTP]]
     * [[Password Resets]]
 * [[Set Repositories]]
+* [[Setting up your development environment]]
