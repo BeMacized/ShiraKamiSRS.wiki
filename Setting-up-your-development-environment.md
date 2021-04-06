@@ -6,7 +6,6 @@ This page describes how to set up ShiraKamiSRS on your local machine for develop
 - A recent version of the [Angular CLI](https://cli.angular.io/)
 - A recent version of the [NestJS CLI](https://docs.nestjs.com/cli/overview)
 - A running instance of [MariaDB](https://mariadb.org/)
-- git
 
 ## Setup
 
