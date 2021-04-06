@@ -1,4 +1,4 @@
-ShiraKamiSRS uses a repository system for users to discover new card sets to add. By default, every ShiraKamiSRS instance is loaded up with the main public repository. Additionally, users can add third-party repositories to ShiraKamiSRS to gain access to more sets hosted within these repositories. 
+ShiraKamiSRS uses a repository system for users to discover new card sets to add. By default, every ShiraKamiSRS instance is loaded up with the main public repository. Users can add third-party repositories to ShiraKamiSRS to gain access to more sets hosted within these repositories. 
 
 **Table of Contents:**
 - [Hosting a repository](#hosting-a-repository)
