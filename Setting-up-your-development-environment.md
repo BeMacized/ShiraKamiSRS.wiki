@@ -24,7 +24,7 @@ This page describes how to set up ShiraKamiSRS on your local machine for develop
 ### Backend Setup
 2. `cd` into `shirakami-srs-api/`
 3. Run `npm install` or `yarn` to grab the latest dependencies, and wait until it completes (Some files are generated on post-install).
-4. Create a file `.env` within `shirakami-srs-api/`. In here you can configure environment variables to configure the backend, in familiar `X=Y` fashion. You can find all configuration options (here)[https://github.com/BeMacized/ShiraKamiSRS/wiki/Image-Configuration]. It is recommended to configure the following:
+4. Create a file `.env` within `shirakami-srs-api/`. In here you can configure environment variables to configure the backend, in familiar `X=Y` fashion. You can find all configuration options [here](https://github.com/BeMacized/ShiraKamiSRS/wiki/Image-Configuration). It is recommended to configure the following:
     - Database connection (`MYSQL_*`)
     - `TYPEORM_LOGGING` (To your preference)
     - `SMTP_SUPPRESS` (To `true`)
